@@ -1,0 +1,19 @@
+name: NethersDelight
+version: "1.0.0"
+main: vectorwing.farmersdelight.paper.AddonPlugin
+api-version: "1.20"
+authors:
+  - "爱玩电脑的小融融"
+  - "Umpaz"
+  - "SoyTutta"
+description: "Nether's Delight Paper Edition. Original authors: Umpaz, SoyTutta. Paper 1.20-26.3 port by 爱玩电脑的小融融."
+dependencies:
+  server:
+    CraftEngine:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    FarmersDelight:
+      load: BEFORE
+      required: true
+      join-classpath: true

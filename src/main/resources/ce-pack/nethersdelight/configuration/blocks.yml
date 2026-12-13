@@ -1,0 +1,997 @@
+blocks:
+  nethersdelight:blackstone_blast_furnace:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:blackstone_blast_furnace
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        lit:
+          type: boolean
+          default: false
+      appearances:
+        "facing=east,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_blast_furnace
+            yaw: -90
+        "facing=east,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_blast_furnace
+            yaw: -90
+        "facing=north,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_blast_furnace
+        "facing=north,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_blast_furnace
+        "facing=south,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_blast_furnace
+            yaw: 180
+        "facing=south,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_blast_furnace
+            yaw: 180
+        "facing=west,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_blast_furnace
+            yaw: 90
+        "facing=west,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_blast_furnace
+            yaw: 90
+      variants:
+        "facing=east,lit=false":
+          appearance: "facing=east,lit=false"
+        "facing=east,lit=true":
+          appearance: "facing=east,lit=true"
+          settings:
+            luminance: 13
+        "facing=north,lit=false":
+          appearance: "facing=north,lit=false"
+        "facing=north,lit=true":
+          appearance: "facing=north,lit=true"
+          settings:
+            luminance: 13
+        "facing=south,lit=false":
+          appearance: "facing=south,lit=false"
+        "facing=south,lit=true":
+          appearance: "facing=south,lit=true"
+          settings:
+            luminance: 13
+        "facing=west,lit=false":
+          appearance: "facing=west,lit=false"
+        "facing=west,lit=true":
+          appearance: "facing=west,lit=true"
+          settings:
+            luminance: 13
+  nethersdelight:blackstone_furnace:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:blackstone_furnace
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        lit:
+          type: boolean
+          default: false
+      appearances:
+        "facing=east,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_furnace
+            yaw: -90
+        "facing=east,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_furnace
+            yaw: -90
+        "facing=north,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_furnace
+        "facing=north,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_furnace
+        "facing=south,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_furnace
+            yaw: 180
+        "facing=south,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_furnace
+            yaw: 180
+        "facing=west,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_furnace
+            yaw: 90
+        "facing=west,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_furnace
+            yaw: 90
+      variants:
+        "facing=east,lit=false":
+          appearance: "facing=east,lit=false"
+        "facing=east,lit=true":
+          appearance: "facing=east,lit=true"
+          settings:
+            luminance: 13
+        "facing=north,lit=false":
+          appearance: "facing=north,lit=false"
+        "facing=north,lit=true":
+          appearance: "facing=north,lit=true"
+          settings:
+            luminance: 13
+        "facing=south,lit=false":
+          appearance: "facing=south,lit=false"
+        "facing=south,lit=true":
+          appearance: "facing=south,lit=true"
+          settings:
+            luminance: 13
+        "facing=west,lit=false":
+          appearance: "facing=west,lit=false"
+        "facing=west,lit=true":
+          appearance: "facing=west,lit=true"
+          settings:
+            luminance: 13
+  nethersdelight:blackstone_stove:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:blackstone_stove
+    settings:
+      hardness: 3.5
+      resistance: 4
+      is_suffocating: true
+      is_redstone_conductor: true
+      sounds:
+        break: minecraft:block.stone.break
+        place: minecraft:block.stone.place
+        hit: minecraft:block.stone.hit
+        step: minecraft:block.stone.step
+        fall: minecraft:block.stone.fall
+      tags:
+        - minecraft:mineable/pickaxe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        lit:
+          type: boolean
+          default: false
+        soul:
+          type: boolean
+          default: false
+      appearances:
+        "facing=north,lit=false,soul=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+        "facing=south,lit=false,soul=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: 180
+        "facing=west,lit=false,soul=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: 90
+        "facing=east,lit=false,soul=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: -90
+        "facing=north,lit=true,soul=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+        "facing=south,lit=true,soul=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: 180
+        "facing=west,lit=true,soul=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: 90
+        "facing=east,lit=true,soul=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: -90
+        "facing=north,lit=true,soul=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+        "facing=south,lit=true,soul=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: 180
+        "facing=west,lit=true,soul=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: 90
+        "facing=east,lit=true,soul=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:blackstone_stove
+            yaw: -90
+      variants:
+        "facing=north,lit=false,soul=false":
+          appearance: "facing=north,lit=false,soul=false"
+        "facing=south,lit=false,soul=false":
+          appearance: "facing=south,lit=false,soul=false"
+        "facing=west,lit=false,soul=false":
+          appearance: "facing=west,lit=false,soul=false"
+        "facing=east,lit=false,soul=false":
+          appearance: "facing=east,lit=false,soul=false"
+        "facing=north,lit=true,soul=false":
+          appearance: "facing=north,lit=true,soul=false"
+          settings:
+            luminance: 13
+        "facing=south,lit=true,soul=false":
+          appearance: "facing=south,lit=true,soul=false"
+          settings:
+            luminance: 13
+        "facing=west,lit=true,soul=false":
+          appearance: "facing=west,lit=true,soul=false"
+          settings:
+            luminance: 13
+        "facing=east,lit=true,soul=false":
+          appearance: "facing=east,lit=true,soul=false"
+          settings:
+            luminance: 13
+        "facing=north,lit=true,soul=true":
+          appearance: "facing=north,lit=true,soul=true"
+          settings:
+            luminance: 13
+        "facing=south,lit=true,soul=true":
+          appearance: "facing=south,lit=true,soul=true"
+          settings:
+            luminance: 13
+        "facing=west,lit=true,soul=true":
+          appearance: "facing=west,lit=true,soul=true"
+          settings:
+            luminance: 13
+        "facing=east,lit=true,soul=true":
+          appearance: "facing=east,lit=true,soul=true"
+          settings:
+            luminance: 13
+  nethersdelight:crimson_fungus_colony:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:crimson_fungus_colony
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - nethersdelight:rich_soil
+          - nethersdelight:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 3
+      appearances:
+        "age=0":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:crimson_fungus_colony
+        "age=1":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:crimson_fungus_colony
+        "age=2":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:crimson_fungus_colony
+        "age=3":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:crimson_fungus_colony
+      variants:
+        "age=0":
+          appearance: "age=0"
+        "age=1":
+          appearance: "age=1"
+        "age=2":
+          appearance: "age=2"
+        "age=3":
+          appearance: "age=3"
+  nethersdelight:hoglin_trophy:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:hoglin_trophy
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "facing=east":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:hoglin_trophy
+            yaw: -90
+        "facing=north":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:hoglin_trophy
+        "facing=south":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:hoglin_trophy
+            yaw: 180
+        "facing=west":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:hoglin_trophy
+            yaw: 90
+      variants:
+        "facing=east":
+          appearance: "facing=east"
+        "facing=north":
+          appearance: "facing=north"
+        "facing=south":
+          appearance: "facing=south"
+        "facing=west":
+          appearance: "facing=west"
+  nethersdelight:nether_brick_smoker:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:nether_brick_smoker
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        lit:
+          type: boolean
+          default: false
+      appearances:
+        "facing=east,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:nether_brick_smoker
+            yaw: -90
+        "facing=east,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:nether_brick_smoker
+            yaw: -90
+        "facing=north,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:nether_brick_smoker
+        "facing=north,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:nether_brick_smoker
+        "facing=south,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:nether_brick_smoker
+            yaw: 180
+        "facing=south,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:nether_brick_smoker
+            yaw: 180
+        "facing=west,lit=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:nether_brick_smoker
+            yaw: 90
+        "facing=west,lit=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:nether_brick_smoker
+            yaw: 90
+      variants:
+        "facing=east,lit=false":
+          appearance: "facing=east,lit=false"
+        "facing=east,lit=true":
+          appearance: "facing=east,lit=true"
+          settings:
+            luminance: 13
+        "facing=north,lit=false":
+          appearance: "facing=north,lit=false"
+        "facing=north,lit=true":
+          appearance: "facing=north,lit=true"
+          settings:
+            luminance: 13
+        "facing=south,lit=false":
+          appearance: "facing=south,lit=false"
+        "facing=south,lit=true":
+          appearance: "facing=south,lit=true"
+          settings:
+            luminance: 13
+        "facing=west,lit=false":
+          appearance: "facing=west,lit=false"
+        "facing=west,lit=true":
+          appearance: "facing=west,lit=true"
+          settings:
+            luminance: 13
+  nethersdelight:propelplant_cane:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:propelplant_cane
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        bud:
+          type: boolean
+          default: false
+        pearl:
+          type: boolean
+          default: false
+        stem:
+          type: boolean
+          default: false
+      appearances:
+        "bud=false,pearl=false,stem=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_cane
+        "bud=false,pearl=false,stem=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_cane
+        "bud=false,pearl=true,stem=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_cane
+        "bud=true,pearl=false,stem=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_cane
+        "bud=false,pearl=true,stem=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_cane
+        "bud=true,pearl=false,stem=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_cane
+        "bud=true,pearl=true,stem=false":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_cane
+        "bud=true,pearl=true,stem=true":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_cane
+      variants:
+        "bud=false,pearl=false,stem=false":
+          appearance: "bud=false,pearl=false,stem=false"
+        "bud=false,pearl=false,stem=true":
+          appearance: "bud=false,pearl=false,stem=true"
+        "bud=false,pearl=true,stem=false":
+          appearance: "bud=false,pearl=true,stem=false"
+        "bud=true,pearl=false,stem=false":
+          appearance: "bud=true,pearl=false,stem=false"
+        "bud=false,pearl=true,stem=true":
+          appearance: "bud=false,pearl=true,stem=true"
+        "bud=true,pearl=false,stem=true":
+          appearance: "bud=true,pearl=false,stem=true"
+        "bud=true,pearl=true,stem=false":
+          appearance: "bud=true,pearl=true,stem=false"
+        "bud=true,pearl=true,stem=true":
+          appearance: "bud=true,pearl=true,stem=true"
+  nethersdelight:propelplant_wall_torch:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:propelplant_wall_torch
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "facing=east":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_wall_torch
+        "facing=north":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_wall_torch
+            yaw: 90
+        "facing=south":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_wall_torch
+            yaw: -90
+        "facing=west":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:propelplant_wall_torch
+            yaw: 180
+      variants:
+        "facing=east":
+          appearance: "facing=east"
+        "facing=north":
+          appearance: "facing=north"
+        "facing=south":
+          appearance: "facing=south"
+        "facing=west":
+          appearance: "facing=west"
+  nethersdelight:soul_compost:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:soul_compost
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        composting:
+          type: int
+          default: 0
+          min: 0
+          max: 3
+      appearances:
+        "composting=0":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:soul_compost
+        "composting=1":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:soul_compost
+        "composting=2":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:soul_compost
+        "composting=3":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:soul_compost
+      variants:
+        "composting=0":
+          appearance: "composting=0"
+        "composting=1":
+          appearance: "composting=1"
+        "composting=2":
+          appearance: "composting=2"
+        "composting=3":
+          appearance: "composting=3"
+  nethersdelight:stuffed_hoglin:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:stuffed_hoglin
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      auto_state:
+        type: solid
+        id: nethersdelight_carrier_solid
+      transparent: true
+      entity_renderer:
+        item: nethersdelight:stuffed_hoglin
+        yaw: 180
+  nethersdelight:warped_fungus_colony:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: nethersdelight:warped_fungus_colony
+    settings:
+      hardness: 0
+      resistance: 0
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.crop.break
+        place: minecraft:item.crop.plant
+        hit: minecraft:block.grass.hit
+        step: minecraft:block.grass.step
+        fall: minecraft:block.grass.fall
+      tags:
+        - minecraft:mineable/axe
+        - minecraft:crops
+    behaviors:
+      - type: liquid_flowable_block
+      - type: crop_block
+        grow_speed: 0.125
+      - type: bush_block
+        bottom_blocks:
+          - minecraft:farmland
+          - minecraft:dirt
+          - nethersdelight:rich_soil
+          - nethersdelight:rich_soil_farmland
+    states:
+      properties:
+        age:
+          type: int
+          default: 0
+          min: 0
+          max: 3
+      appearances:
+        "age=0":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:warped_fungus_colony
+        "age=1":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:warped_fungus_colony
+        "age=2":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:warped_fungus_colony
+        "age=3":
+          auto_state:
+            type: solid
+            id: nethersdelight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: nethersdelight:warped_fungus_colony
+      variants:
+        "age=0":
+          appearance: "age=0"
+        "age=1":
+          appearance: "age=1"
+        "age=2":
+          appearance: "age=2"
+        "age=3":
+          appearance: "age=3"

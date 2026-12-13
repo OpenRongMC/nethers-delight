@@ -1,0 +1,10 @@
+recipes:
+  - id: nethersdelight:cutting_hoglin_sausage_alt
+    input:
+      - "nethersdelight:hoglin_loin"
+    tools:
+      - "#forge:tools/knives"
+    results:
+      - id: mynethersdelight:hoglin_sausage
+        count: 2
+        chance: 1

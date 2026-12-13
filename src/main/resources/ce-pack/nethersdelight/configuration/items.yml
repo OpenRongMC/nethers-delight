@@ -1,0 +1,382 @@
+items:
+  nethersdelight:blackstone_blast_furnace:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/blackstone_blast_furnace
+    data:
+      item_name: "<!i><lang:item.nethersdelight.blackstone_blast_furnace>"
+    behavior:
+      type: block_item
+      block: nethersdelight:blackstone_blast_furnace
+  nethersdelight:blackstone_furnace:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/blackstone_furnace
+    data:
+      item_name: "<!i><lang:item.nethersdelight.blackstone_furnace>"
+    behavior:
+      type: block_item
+      block: nethersdelight:blackstone_furnace
+  nethersdelight:blackstone_stove:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/blackstone_stove
+    data:
+      item_name: "<!i><lang:item.nethersdelight.blackstone_stove>"
+    behavior:
+      type: block_item
+      block: nethersdelight:blackstone_stove
+  nethersdelight:crimson_fungus_colony:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/crimson_fungus_colony
+    data:
+      item_name: "<!i><lang:item.nethersdelight.crimson_fungus_colony>"
+    behavior:
+      type: block_item
+      block: nethersdelight:crimson_fungus_colony
+  nethersdelight:diamond_machete:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/diamond_machete
+    data:
+      item_name: "<!i><lang:item.nethersdelight.diamond_machete>"
+  nethersdelight:golden_machete:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/golden_machete
+    data:
+      item_name: "<!i><lang:item.nethersdelight.golden_machete>"
+  nethersdelight:grilled_strider:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/grilled_strider
+    data:
+      item_name: "<!i><lang:item.nethersdelight.grilled_strider>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.9
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  nethersdelight:ground_strider:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/ground_strider
+    data:
+      item_name: "<!i><lang:item.nethersdelight.ground_strider>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.75
+        can_always_eat: false
+  nethersdelight:hoglin_ear:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/hoglin_ear
+    data:
+      item_name: "<!i><lang:item.nethersdelight.hoglin_ear>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.5
+        can_always_eat: false
+  nethersdelight:hoglin_hide:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/hoglin_hide
+    data:
+      item_name: "<!i><lang:item.nethersdelight.hoglin_hide>"
+  nethersdelight:hoglin_loin:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/hoglin_loin
+    data:
+      item_name: "<!i><lang:item.nethersdelight.hoglin_loin>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 0.25
+        can_always_eat: false
+  nethersdelight:hoglin_sirloin:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/hoglin_sirloin
+    data:
+      item_name: "<!i><lang:item.nethersdelight.hoglin_sirloin>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 7
+        saturation: 0.75
+        can_always_eat: false
+  nethersdelight:hoglin_trophy:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/hoglin_trophy
+    data:
+      item_name: "<!i><lang:item.nethersdelight.hoglin_trophy>"
+    behavior:
+      type: block_item
+      block: nethersdelight:hoglin_trophy
+  nethersdelight:iron_machete:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/iron_machete
+    data:
+      item_name: "<!i><lang:item.nethersdelight.iron_machete>"
+  nethersdelight:magma_gelatin:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/magma_gelatin
+    data:
+      item_name: "<!i><lang:item.nethersdelight.magma_gelatin>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 1
+        saturation: 6
+        can_always_eat: false
+  nethersdelight:mimicarnation:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/mimicarnation
+    data:
+      item_name: "<!i><lang:item.nethersdelight.mimicarnation>"
+  nethersdelight:nether_brick_smoker:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/nether_brick_smoker
+    data:
+      item_name: "<!i><lang:item.nethersdelight.nether_brick_smoker>"
+    behavior:
+      type: block_item
+      block: nethersdelight:nether_brick_smoker
+  nethersdelight:nether_skewer:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/nether_skewer
+    data:
+      item_name: "<!i><lang:item.nethersdelight.nether_skewer>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 7
+        saturation: 0.5
+        can_always_eat: false
+  nethersdelight:netherite_machete:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/netherite_machete
+    data:
+      item_name: "<!i><lang:item.nethersdelight.netherite_machete>"
+  nethersdelight:plate_of_stuffed_hoglin_ham:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/plate_of_stuffed_hoglin_ham
+    data:
+      item_name: "<!i><lang:item.nethersdelight.plate_of_stuffed_hoglin_ham>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.75
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  nethersdelight:plate_of_stuffed_hoglin_roast:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/plate_of_stuffed_hoglin_roast
+    data:
+      item_name: "<!i><lang:item.nethersdelight.plate_of_stuffed_hoglin_roast>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.6
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  nethersdelight:plate_of_stuffed_hoglin_snout:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/plate_of_stuffed_hoglin_snout
+    data:
+      item_name: "<!i><lang:item.nethersdelight.plate_of_stuffed_hoglin_snout>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 14
+        saturation: 0.9
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  nethersdelight:propelpearl:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/propelpearl
+    data:
+      item_name: "<!i><lang:item.nethersdelight.propelpearl>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.5
+        can_always_eat: false
+  nethersdelight:propelplant_cane:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/propelplant_cane
+    data:
+      item_name: "<!i><lang:item.nethersdelight.propelplant_cane>"
+    behavior:
+      type: block_item
+      block: nethersdelight:propelplant_cane
+  nethersdelight:propelplant_stem:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/propelplant_stem
+    data:
+      item_name: "<!i><lang:item.nethersdelight.propelplant_stem>"
+  nethersdelight:propelplant_torch:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/propelplant_torch
+    data:
+      item_name: "<!i><lang:item.nethersdelight.propelplant_torch>"
+  nethersdelight:raw_stuffed_hoglin:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/raw_stuffed_hoglin
+    data:
+      item_name: "<!i><lang:item.nethersdelight.raw_stuffed_hoglin>"
+  nethersdelight:rich_soul_soil:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/rich_soul_soil
+    data:
+      item_name: "<!i><lang:item.nethersdelight.rich_soul_soil>"
+  nethersdelight:soul_compost:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/soul_compost
+    data:
+      item_name: "<!i><lang:item.nethersdelight.soul_compost>"
+    behavior:
+      type: block_item
+      block: nethersdelight:soul_compost
+  nethersdelight:strider_moss_stew:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/strider_moss_stew
+    data:
+      item_name: "<!i><lang:item.nethersdelight.strider_moss_stew>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.6
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  nethersdelight:strider_slice:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/strider_slice
+    data:
+      item_name: "<!i><lang:item.nethersdelight.strider_slice>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 0.7
+        can_always_eat: false
+  nethersdelight:stuffed_hoglin:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/stuffed_hoglin
+    data:
+      item_name: "<!i><lang:item.nethersdelight.stuffed_hoglin>"
+    behavior:
+      type: block_item
+      block: nethersdelight:stuffed_hoglin
+  nethersdelight:warped_fungus_colony:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/warped_fungus_colony
+    data:
+      item_name: "<!i><lang:item.nethersdelight.warped_fungus_colony>"
+    behavior:
+      type: block_item
+      block: nethersdelight:warped_fungus_colony
+  nethersdelight:warped_moldy_meat:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: nethersdelight:item/warped_moldy_meat
+    data:
+      item_name: "<!i><lang:item.nethersdelight.warped_moldy_meat>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 9
+        saturation: 0.8
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  nethersdelight:potted_mimicarnation:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:block/potted_mimicarnation
+    data:
+      item_name: "<!i><lang:item.nethersdelight.potted_mimicarnation>"
+  nethersdelight:propelplant_wall_torch:
+    material: paper
+    model:
+      type: minecraft:model
+      path: nethersdelight:block/propelplant_wall_torch
+    data:
+      item_name: "<!i><lang:item.nethersdelight.propelplant_wall_torch>"
+    behavior:
+      type: block_item
+      block: nethersdelight:propelplant_wall_torch

@@ -1,0 +1,42 @@
+categories:
+  nethersdelight:all:
+    priority: 22
+    name: "<!i><white>下界乐事</white>"
+    icon: nethersdelight:stuffed_hoglin
+    list:
+      - nethersdelight:blackstone_blast_furnace
+      - nethersdelight:blackstone_furnace
+      - nethersdelight:blackstone_stove
+      - nethersdelight:crimson_fungus_colony
+      - nethersdelight:diamond_machete
+      - nethersdelight:golden_machete
+      - nethersdelight:grilled_strider
+      - nethersdelight:ground_strider
+      - nethersdelight:hoglin_ear
+      - nethersdelight:hoglin_hide
+      - nethersdelight:hoglin_loin
+      - nethersdelight:hoglin_sirloin
+      - nethersdelight:hoglin_trophy
+      - nethersdelight:iron_machete
+      - nethersdelight:magma_gelatin
+      - nethersdelight:mimicarnation
+      - nethersdelight:nether_brick_smoker
+      - nethersdelight:nether_skewer
+      - nethersdelight:netherite_machete
+      - nethersdelight:plate_of_stuffed_hoglin_ham
+      - nethersdelight:plate_of_stuffed_hoglin_roast
+      - nethersdelight:plate_of_stuffed_hoglin_snout
+      - nethersdelight:potted_mimicarnation
+      - nethersdelight:propelpearl
+      - nethersdelight:propelplant_cane
+      - nethersdelight:propelplant_stem
+      - nethersdelight:propelplant_torch
+      - nethersdelight:propelplant_wall_torch
+      - nethersdelight:raw_stuffed_hoglin
+      - nethersdelight:rich_soul_soil
+      - nethersdelight:soul_compost
+      - nethersdelight:strider_moss_stew
+      - nethersdelight:strider_slice
+      - nethersdelight:stuffed_hoglin
+      - nethersdelight:warped_fungus_colony
+      - nethersdelight:warped_moldy_meat
